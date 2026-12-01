@@ -98,16 +98,7 @@ C 与 A 的四向平均准确率相差 +5.68 个百分点。评价增强的作�
 
 本次改进体现在可归因的消融、独立验证集、位置扰动评测和可追溯的预测记录。与示例报告的运行环境和数据选择过程存在差异，数值比较以本实验同条件三组对照为依据。
 
-## 运行方法
 
-```bash
-python -m pip install -r requirements.txt
-python run_experiment.py --epochs 15 --batch-size 512 --seed 42
-python verify_results.py
-python make_figures.py
-```
-
-训练脚本默认从项目 data 目录读取或下载 MNIST。data 目录已加入 gitignore。已执行的 [experiment5.ipynb](experiment5.ipynb) 可直接查看结果，设置 RUN_TRAINING=True 可重新训练。
 
 ### 文件导航
 
@@ -119,11 +110,7 @@ python make_figures.py
 - [checkpoints](checkpoints) 保存三个按验证损失选出的权重。
 - [Word 实验报告](reports/薛昕瑶_202410315005_CNN实验五报告.docx) 可编辑。
 
-## 参考与来源
 
-课堂 PDF 提供 LeNet 基础任务，顾禹东的示例用于了解报告要求。本项目重新组织实现、实验协议与分析，全部结果图来自此次实际运行。
-
-- 课堂参考　实验五参考代码.pdf，LeNet 补全题与特征可视化
 - 报告示例　https://github.com/Guyudong1/CV_exp/tree/main/5th.exp
 - 固定参考版本　https://github.com/Guyudong1/CV_exp/tree/4c9065cd21ffcdac8e11519fcc384ae94cccabe5/5th.exp
 - 交叉熵文档　https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html
