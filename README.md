@@ -109,9 +109,5 @@ C 与 A 的四向平均准确率相差 +5.68 个百分点。评价增强的作�
 - [results/predictions.csv](results/predictions.csv) 保存逐样本原图与扰动图预测。
 - [checkpoints](checkpoints) 保存三个按验证损失选出的权重。
 - [Word 实验报告](reports/薛昕瑶_202410315005_CNN实验五报告.docx) 可编辑。
-
-
-- 报告示例　https://github.com/Guyudong1/CV_exp/tree/main/5th.exp
-- 固定参考版本　https://github.com/Guyudong1/CV_exp/tree/4c9065cd21ffcdac8e11519fcc384ae94cccabe5/5th.exp
 - 交叉熵文档　https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html
 - MNIST 接口　https://docs.pytorch.org/vision/stable/generated/torchvision.datasets.MNIST.html
